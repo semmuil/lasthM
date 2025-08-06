@@ -1,0 +1,198 @@
+{
+    "clothes": [
+        {
+            "id": 1,
+            "name": "Regular-Fit Linen-Blend Pants",
+            "category": "Pants",
+            "price": 34.99,
+            "sizes": ["XS", "S", "M", "L", "XL", "XXL", "XXXL", "3XL"],
+            "colors": {
+                "Cream": [
+                    "https://image.hm.com/assets/hm/de/bd/debde7ca69060b5c3a4a53f3f301016ee673f01a.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/52/43/524387cebe41497fa03090cd37ba71483b320192.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/15/f1/15f136f4955571f57010dafb460693bff047073a.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/7d/a7/7da7442d9319870fa860aea56aebbd18e67cb391.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/23/fa/23fa7fd43c717d19382d355bf34fdac9e3c8ab6b.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/23/fa/23fa7fd43c717d19382d355bf34fdac9e3c8ab6b.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/5a/f6/5af699e588d72cba035f541790bd1c0278ee0c3e.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/66/71/66713e7bd969c9f96ed04e1266fa105d80ac59f3.jpg?imwidth=2160",
+                    "https://image.hm.com/assets/hm/42/17/421795221f77a8713a534d0a2971ff461efcfa49.jpg?imwidth=2160"
+                ],
+                "Black": [
+                    "https://image.hm.com/assets/hm/cb/33/cb33099dfb9c05d594cd656e96b37c8e73e2c536.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/61/fb/61fbdb01c8383aab23df356ff8abcb680771a549.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/d4/4d/d44d977329a6860ea6a0ae132ffda2ffd7bcfc08.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/a6/c0/a6c0c7f37740e9edc7d4158ae83a261aae73ff28.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/b0/43/b043f0f0eeaba1bcf1ea0d7937bfe6bd48925a05.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/e3/94/e394c7844203890e951f6126e2b86192140b049b.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/55/50/555078a0e5ae9ed54471a31dbd203c4bb86470a1.jpg?imwidth=1536",
+                    "."
+                ]
+            },
+            "Description & fit": "Regular-fit pants in an airy, woven cotton and linen blend with a comfortable, classic silhouette. Drawstring and covered elastic at waistband and zip fly with button. Side pockets and a welt back pocket. Cotton and linen blends combine the softness of cotton with the sturdiness of linen, creating a beautiful, textured fabric that is breathable and perfectly draped.",
+            "Size:": "Inner leg: Length: 32 in (Size L)",
+            "Length": "Long",
+            "Waist Rise:": "Regular waist",
+            "Fit": "Regular fit",
+            "Style": "Pull-on pants",
+            "Description":"Cream, Solid-color",
+            "Imported": "Yes",
+            "Material": "Cotton 55%, Linen 45%",
+            "Pocket lining":"Polyester 65%, Cotton 35%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron medium temperature. Do not dry-clean.",
+            "Delivery and payments": "SHIPPING: Shipping is available to customers at least 13 years of age with a valid US shipping and billing address. H&M HOME furniture, shelving, lighting and area rugs can only be shipped via standard shipping. Orders placed using any other method will be cancelled and a refund will be issued. PAYMENT: We accept card payments via Visa, Apple Pay, MasterCard, Discover and American Express. You can also pay with Klarna's flexible payment options, PayPal and H&M Gift Cards. Learn more on our customer service pages."
+        },
+        {
+            "id": 2,
+            "name": "Slim-Fit Chino Pants",
+            "category": "Pants",
+            "price": 24.99,
+            "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+            "colors": {
+                "Beige": [
+                    "https://image.hm.com/assets/hm/ea/3b/ea3b864ab5e3094a3bf80ae7372d3516c9c2d5fb.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/06/a2/06a2c81ad4da0e9212a32234da50ee1e6ad88311.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/c8/36/c8367adfe9d4a2f7ba6cc8a765d74f160003a683.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/85/4f/854f05e5edde495ba0d43239744aa4c9374b623e.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/05/ea/05eaf4f96d11a3cb3ef7124aeaf4a94f6c9260a3.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/44/0c/440c7276f1a3a02b736b1d5ba7bfe3997ec9be74.jpg?imwidth=1536"
+                ],
+                "Navy Blue": [
+                    "https://image.hm.com/assets/hm/44/a4/44a4c4cc0c497e4b5e45201d2b4a3bb11e1a0c9c.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/de/2b/de2be9751ca01eadcea7b991620fe20174b7e5e7.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/69/60/69605e002a92779c513115ecb98bf1d94b4d5773.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/4d/c6/4dc646659bcf85f70764b9199c89114102251647.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/72/9d/729d4bc34c3391f4f26d1d29bc1d4f09408c78df.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/88/5c/885c50583c5a8d5cc14b6028de734c3c38f5dc2d.jpg?imwidth=1536"
+                ]
+            },
+            "Description & fit": "Slim-fit chino pants in woven cotton twill with a sleek, modern silhouette. Button and zip fly, side pockets, and welt back pockets. Classic chino styling perfect for both casual and smart-casual occasions.",
+            "Size:": "Inner leg: Length: 32 in (Size L)",
+            "Length": "Long",
+            "Waist Rise:": "Regular waist",
+            "Fit": "Slim fit",
+            "Style": "Chino pants",
+            "Description":"Solid-color chino",
+            "Imported": "Yes",
+            "Material": "Cotton 98%, Elastane 2%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron medium temperature. Do not dry-clean."
+        },
+        {
+            "id": 3,
+            "name": "Regular-Fit Cotton T-Shirt",
+            "category": "T-shirts",
+            "price": 9.99,
+            "sizes": ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
+            "colors": {
+                "Black": [
+                    "https://image.hm.com/assets/hm/ba/f9/baf9ae5354aeeffd3123060ca22d59166d552c6e.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/1f/ab/1fab3293286ca15edae329d6cdc9edfe2de6885b.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/83/08/8308a8a9fe0a2830b7c866a6f3de0704bde24666.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/c4/97/c497e8f269bf9c91c8256b0cb40d334974676656.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/44/42/4442fbac4e3080ec20b2f14e353fea267249b0dd.jpg?imwidth=15360",
+                    "https://image.hm.com/assets/hm/bd/df/bddf2d435d2f48af8ca30a3f93360f59a092372d.jpg?imwidth=1536"
+                ],
+                "White": [
+                    "https://image.hm.com/assets/hm/d0/47/d047a59f10d335e2351218f2bb286be6fc0a94b4.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/88/73/88730dddd4c8bd353b6f5936fa5d402e32efcca4.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/55/26/55262a27abd8b5b6004b2c18968d3137e98c58a7.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/15/e2/15e248a5db0d4c0cb12ee3ce05801d734d1fbdb2.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/bd/e4/bde4ef42f917ccb678c4ff1d218520ce2f10ff6d.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/ea/8d/ea8d96590fcdac8f92ed69c6ae119ede1325530b.jpg?imwidth=1536"
+                ]
+            },
+            "Description & fit": "Regular-fit T-shirt in soft cotton jersey with a classic crew neckline and short sleeves. Perfect basic piece for everyday wear and layering.",
+            "Length": "Regular",
+            "Fit": "Regular fit",
+            "Style": "Crew neck T-shirt",
+            "Description":"Solid-color basic tee",
+            "Imported": "Yes",
+            "Material": "Cotton 100%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron low temperature."
+        },
+        {
+            "id": 4,
+            "name": "Muscle-Fit Graphic T-Shirt",
+            "category": "T-shirts",
+            "price": 14.99,
+            "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+            "colors": {
+                "Black": [
+                    "https://image.hm.com/assets/hm/9c/88/9c88ddb1d62f7ea8ef5a5ec5ba9c03e286a27d0b.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/b5/2f/b52f4c27cdb99ba3e21a73f61db40e3870ed07b6.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/cb/70/cb707a0747c8ce62e18c7236ddbfea431e976ca6.jpg?imwidth=1536"
+                ],
+                "Dark Gray": [
+                    "https://image.hm.com/assets/hm/ef/33/ef332465216721eb99e158fddef7ca1d69d200a7.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/34/12/34124a715a6d5b45e5da7ff2fbb66b592e97a998.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/38/e9/38e999c0cf4ba57a29f48b2e54468ee9bee9be2d.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/a6/10/a61095f0d1c9f82ad3e1c0ffbaa823d567d9aca7.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/36/38/3638529e6060ead449afee3067425e0013503383.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/e2/3c/e23ca60e87a711255eb8b701cc124c5efaaa1cc6.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/69/30/6930ded651c94aeb1455278119108d88bf57843c.jpg?imwidth=1536"
+                ]
+            },
+            "Description & fit": "Muscle-fit T-shirt in soft cotton jersey with a printed design on the front. Crew neckline and short sleeves. Close-fitting silhouette that follows the body's contours.",
+            "Length": "Regular",
+            "Fit": "Muscle fit",
+            "Style": "Graphic T-shirt",
+            "Description":"Printed graphic design",
+            "Imported": "Yes",
+            "Material": "Cotton 100%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron low temperature."
+        },
+        {
+            "id": 6,
+            "name": "Relaxed-Fit Flannel Shirt",
+            "category": "Shirts",
+            "price": 29.99,
+            "sizes": ["S", "M", "L", "XL", "XXL"],
+            "colors": {
+                "Red/Black Check": [],
+                "Navy/Green Check": [],
+                "Gray/Black Check": [],
+                "Blue/White Check": []
+            },
+            "Description & fit": "Relaxed-fit shirt in soft cotton flannel with a classic check pattern. Spread collar, button placket, and long sleeves with buttoned cuffs. Two chest pockets with flaps. Perfect for casual weekend wear.",
+            "Length": "Regular",
+            "Fit": "Relaxed fit",
+            "Style": "Flannel shirt",
+            "Description":"Check pattern flannel",
+            "Imported": "Yes",
+            "Material": "Cotton 100%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron medium temperature."
+        },
+        {
+            "id": 7,
+            "name": "Slim-Fit Denim Jeans",
+            "category": "Jeans",
+            "price": 39.99,
+            "sizes": ["28", "30", "32", "34", "36", "38", "40"],
+            "colors": {
+                "Dark Denim Blue": [
+                    "https://image.hm.com/assets/hm/bc/44/bc44e64bacdc54f76a8c162bfb59c7b46389c8a8.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/93/7d/937d425080835416bc73b2b2feb4534e8971eb02.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/24/4a/244a37794c2a559f86bbd30627ec87b78b1f768e.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/d0/92/d09275ac9d0e4b0f11191122bba18c50f0dee7f4.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/fb/8c/fb8c9cd13d78a0f1c31fffe257a80351dc36ad2a.jpg?imwidth=1536"
+                ],
+                "Black": [
+                    "https://image.hm.com/assets/hm/09/60/0960bc6def692b77cd1a3858e03359b10dc8d821.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/9d/2d/9d2d00bb23bc618eb0e900e4dd3c90e59b59c902.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/75/89/7589c51434d371cfc39e4b20427074ec4e069943.jpg?imwidth=1536",
+                    "https://image.hm.com/assets/hm/db/fb/dbfbc515a4da41b7bcc224c02edfd41386558e3f.jpg?imwidth=1536"
+                ]
+            },
+            "Description & fit": "Slim-fit jeans in washed denim with a modern, tapered silhouette. Five-pocket styling with button and zip fly. Slightly stretchy for comfort and mobility.",
+            "Size:": "Inner leg: Length: 32 in (Size 32)",
+            "Length": "Long",
+            "Waist Rise:": "Regular waist",
+            "Fit": "Slim fit",
+            "Style": "5-pocket jeans",
+            "Description":"Classic denim styling",
+            "Imported": "Yes",
+            "Material": "Cotton 79%, Polyester 20%, Elastane 1%",
+            "Care instructions": "Machine wash warm, normal cycle. Do not bleach. Tumble dry low. Iron medium temperature."
+        }
+    ]
+}
